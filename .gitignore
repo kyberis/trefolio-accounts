@@ -1,0 +1,13 @@
+node_modules/
+.next/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.env.local
+# Optional local-only overrides; committed `.npmrc` pins the public registry.
+.npmrc.local
+idp-private.pem
+idp-public.pem
+.vercel
+*.tsbuildinfo
